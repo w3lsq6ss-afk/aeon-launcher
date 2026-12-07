@@ -1,0 +1,16 @@
+{
+  "version": "3.1",
+  "min_supported": "2.0",
+  "published": "2026-12-07T16:16:14Z",
+  "channel": "stable",
+  "notes": {
+    "ru": "Лесной бот (фарм, стаки, ротация и маршруты), панель игроков Overwolf, таймер Рошана и Аегиса, панель нетворса, уведомления о покупках, метки и радиусы вардов, трекер волн крипов, расширенные полоски врагов и кнопка паники; темы оформления, язык RU/EN и экспорт конфига; ребрендинг в Aeon Changer, убран Melonity.",
+    "en": "Jungle Bot (farming, stacking, routing, retreat rules), Overwolf player panel, Roshan & Aegis timer, team net worth panel, enemy item purchase alerts, ward markers and ranges, creep wave tracker, expanded enemy bars and panic hotkey; overlay themes, RU/EN localization and config export/import; rebranded to Aeon Changer, Melonity removed."
+  },
+  "exe": {
+    "url": "https://github.com/w3lsq6ss-afk/aeon-launcher/releases/download/v3.1/aeon_changer.exe",
+    "size": 36720229,
+    "sha256": "2187ac9919445dc37a5f12940d568653dde2783381e2688bd1520d9c2577087a"
+  },
+  "sig": "14bdf60a7e50c60b37461cfe517b227a0bbf1fb0c3773a25f75f849e23f8cc740779752c33ce519dafb09130c30fa6e3b46f9cfbd4c4ba11b272eb477e44e807"
+}
