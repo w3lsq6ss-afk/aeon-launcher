@@ -1,16 +1,16 @@
 {
-  "version": "3.1",
+  "version": "3.2",
   "min_supported": "2.0",
-  "published": "2026-12-07T16:16:14Z",
+  "published": "2026-12-10T17:25:39Z",
   "channel": "stable",
   "notes": {
-    "ru": "Лесной бот (фарм, стаки, ротация и маршруты), панель игроков Overwolf, таймер Рошана и Аегиса, панель нетворса, уведомления о покупках, метки и радиусы вардов, трекер волн крипов, расширенные полоски врагов и кнопка паники; темы оформления, язык RU/EN и экспорт конфига; ребрендинг в Aeon Changer, убран Melonity.",
-    "en": "Jungle Bot (farming, stacking, routing, retreat rules), Overwolf player panel, Roshan & Aegis timer, team net worth panel, enemy item purchase alerts, ward markers and ranges, creep wave tracker, expanded enemy bars and panic hotkey; overlay themes, RU/EN localization and config export/import; rebranded to Aeon Changer, Melonity removed."
+    "ru": "Таймеры целей и детект смока, автопредметы (авто-диспел, спам блинка, добивание скилом), общий скин-релей для пиров, выбор ландшафта (12 террейнов), сундуки больше не попадают в фейковый инвентарь. Убраны панели ультов и предметов, карточка байбека, ТП и кемпов.",
+    "en": "Objective timers and smoke detection, auto-items (auto dispel, blink spam, spell last hit), shared skin relay for peers, terrain picker with 12 terrains, treasures no longer enter the fake inventory. Enemy/ally ult-item panels and the buyback/TP/camps card removed."
   },
   "exe": {
-    "url": "https://github.com/w3lsq6ss-afk/aeon-launcher/releases/download/v3.1/aeon_changer.exe",
-    "size": 36720229,
-    "sha256": "2187ac9919445dc37a5f12940d568653dde2783381e2688bd1520d9c2577087a"
+    "url": "https://github.com/w3lsq6ss-afk/aeon-launcher/releases/download/v3.2/aeon_changer.exe",
+    "size": 36808309,
+    "sha256": "a7dcac8aed1a56a8e5cccc2faab9b5a21c02373513b7e0cdd84642d98d2b6d49"
   },
-  "sig": "14bdf60a7e50c60b37461cfe517b227a0bbf1fb0c3773a25f75f849e23f8cc740779752c33ce519dafb09130c30fa6e3b46f9cfbd4c4ba11b272eb477e44e807"
+  "sig": "5d2bd0f787f7aa48d60aaba101f29c7f47ad35f2dc96927f7b73c9f83a6a41ed2404f828effd1bfe9e124fc39a02fb443692ad880aa114de60114073602c8d04"
 }
