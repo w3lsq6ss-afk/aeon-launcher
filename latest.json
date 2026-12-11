@@ -1,16 +1,16 @@
 {
-  "version": "3.2",
+  "version": "3.3",
   "min_supported": "2.0",
-  "published": "2026-12-10T17:25:39Z",
+  "published": "2026-12-11T15:32:38Z",
   "channel": "stable",
   "notes": {
-    "ru": "Таймеры целей и детект смока, автопредметы (авто-диспел, спам блинка, добивание скилом), общий скин-релей для пиров, выбор ландшафта (12 террейнов), сундуки больше не попадают в фейковый инвентарь. Убраны панели ультов и предметов, карточка байбека, ТП и кемпов.",
-    "en": "Objective timers and smoke detection, auto-items (auto dispel, blink spam, spell last hit), shared skin relay for peers, terrain picker with 12 terrains, treasures no longer enter the fake inventory. Enemy/ally ult-item panels and the buyback/TP/camps card removed."
+    "ru": "Магазин: сборка Dota Plus. Настоящая сборка Plus приходит с приватного API Valve и без подписки не загружается, поэтому панель оставалась пустой. Теперь лаунчер раскладывает локальный облачный гайд героя: предметы по стадиям из itembuilds/default_*.txt плюс популярные предметы героя, порядок способностей из bot_builds.txt. Переключатель «СБОРКИ DOTA+» в НАСТРОЙКАХ — выключение возвращает plus:<герой> и удаляет разложенные гайды.",
+    "en": "Shop: Dota Plus build. The real Plus build comes from Valve's private API and never loads without a subscription, so the panel stayed empty. The launcher now writes a local cloud guide per hero: staged items from itembuilds/default_*.txt plus the hero's popular items, ability order from bot_builds.txt. A Dota+ builds toggle in settings reverts to plus:<hero> and removes the generated guides."
   },
   "exe": {
-    "url": "https://github.com/w3lsq6ss-afk/aeon-launcher/releases/download/v3.2/aeon_changer.exe",
-    "size": 36808309,
-    "sha256": "a7dcac8aed1a56a8e5cccc2faab9b5a21c02373513b7e0cdd84642d98d2b6d49"
+    "url": "https://github.com/w3lsq6ss-afk/aeon-launcher/releases/download/v3.3/aeon_changer.exe",
+    "size": 36824288,
+    "sha256": "92c72423f90d20e3cd0130afeba83bcc1a04ea775bb19740af7dff078dbe24fb"
   },
-  "sig": "5d2bd0f787f7aa48d60aaba101f29c7f47ad35f2dc96927f7b73c9f83a6a41ed2404f828effd1bfe9e124fc39a02fb443692ad880aa114de60114073602c8d04"
+  "sig": "e2def4d15a0699c68ea2e37a97dd3619f88be9d3c76353825741fdfca3a90a5519404e64c5a6a4d34af7ac7eb9b21f82c2ac557d9839f6afe0b9aa54f8035b05"
 }
