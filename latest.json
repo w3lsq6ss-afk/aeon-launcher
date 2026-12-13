@@ -1,16 +1,16 @@
 {
-  "version": "3.3",
+  "version": "3.4",
   "min_supported": "2.0",
-  "published": "2026-12-11T15:32:38Z",
+  "published": "2026-12-13T10:35:34Z",
   "channel": "stable",
   "notes": {
-    "ru": "Магазин: сборка Dota Plus. Настоящая сборка Plus приходит с приватного API Valve и без подписки не загружается, поэтому панель оставалась пустой. Теперь лаунчер раскладывает локальный облачный гайд героя: предметы по стадиям из itembuilds/default_*.txt плюс популярные предметы героя, порядок способностей из bot_builds.txt. Переключатель «СБОРКИ DOTA+» в НАСТРОЙКАХ — выключение возвращает plus:<герой> и удаляет разложенные гайды.",
-    "en": "Shop: Dota Plus build. The real Plus build comes from Valve's private API and never loads without a subscription, so the panel stayed empty. The launcher now writes a local cloud guide per hero: staged items from itembuilds/default_*.txt plus the hero's popular items, ability order from bot_builds.txt. A Dota+ builds toggle in settings reverts to plus:<hero> and removes the generated guides."
+    "ru": "Скриптовый комбо-слой Lua 5.4.7: новая вкладка «Скрипты» в оверлее, 5 встроенных скриптов (Invoker, Pudge, Kunkka, Legion Commander, Skywrath Mage), песочница, hot-reload, слой совместимости Umbrella/Melonity, а также исправление смены скинов и обновление офсетов.",
+    "en": "Lua 5.4.7 combo scripting layer: new Scripts tab in the overlay, 5 built-in hero scripts (Invoker, Pudge, Kunkka, Legion Commander, Skywrath Mage), sandbox, hot-reload, Umbrella/Melonity compatibility layer, plus skin-switching fix and updated offsets."
   },
   "exe": {
-    "url": "https://github.com/w3lsq6ss-afk/aeon-launcher/releases/download/v3.3/aeon_changer.exe",
-    "size": 36824288,
-    "sha256": "92c72423f90d20e3cd0130afeba83bcc1a04ea775bb19740af7dff078dbe24fb"
+    "url": "https://github.com/w3lsq6ss-afk/aeon-launcher/releases/download/v3.4/aeon_changer.exe",
+    "size": 37133560,
+    "sha256": "b36c99a178fdf7cb9b7a4794f762cd3796b2a5b36ad7b2bc1fd0d7897bb74e80"
   },
-  "sig": "e2def4d15a0699c68ea2e37a97dd3619f88be9d3c76353825741fdfca3a90a5519404e64c5a6a4d34af7ac7eb9b21f82c2ac557d9839f6afe0b9aa54f8035b05"
+  "sig": "545d6b46bb4c71eee3a049fc1edfa8f46478fce25faca0a7065084af35c7ccdad02377d85ebcd5df804d4d3c74688ce662b1c9378100f9b921bc3359cdb02f06"
 }
