@@ -1,16 +1,16 @@
 {
-  "version": "3.4",
+  "version": "3.5",
   "min_supported": "2.0",
-  "published": "2026-12-13T10:35:34Z",
+  "published": "2026-12-13T16:36:49Z",
   "channel": "stable",
   "notes": {
-    "ru": "Скриптовый комбо-слой Lua 5.4.7: новая вкладка «Скрипты» в оверлее, 5 встроенных скриптов (Invoker, Pudge, Kunkka, Legion Commander, Skywrath Mage), песочница, hot-reload, слой совместимости Umbrella/Melonity, а также исправление смены скинов и обновление офсетов.",
-    "en": "Lua 5.4.7 combo scripting layer: new Scripts tab in the overlay, 5 built-in hero scripts (Invoker, Pudge, Kunkka, Legion Commander, Skywrath Mage), sandbox, hot-reload, Umbrella/Melonity compatibility layer, plus skin-switching fix and updated offsets."
+    "ru": "Фикс видимости врагов (m_bDormant) для прокастов и +12 встроенных Lua-комбо (Hoodwink, Ember Spirit, Storm Spirit, Tinker, Puck, Tiny, Lina, Lion, SF, Earthshaker, Axe, Zeus)",
+    "en": "Fixed enemy visibility (m_bDormant) for combos and added 12 built-in hero combo scripts (Hoodwink, Ember Spirit, Storm Spirit, Tinker, Puck, Tiny, Lina, Lion, SF, Earthshaker, Axe, Zeus)"
   },
   "exe": {
-    "url": "https://github.com/w3lsq6ss-afk/aeon-launcher/releases/download/v3.4/aeon_changer.exe",
-    "size": 37133560,
-    "sha256": "b36c99a178fdf7cb9b7a4794f762cd3796b2a5b36ad7b2bc1fd0d7897bb74e80"
+    "url": "https://github.com/w3lsq6ss-afk/aeon-launcher/releases/download/v3.5/aeon_changer.exe",
+    "size": 37149536,
+    "sha256": "53741b5585b7c939defbbb41714707ff25dd1b06a1b6b3aa48b97775834b607e"
   },
-  "sig": "545d6b46bb4c71eee3a049fc1edfa8f46478fce25faca0a7065084af35c7ccdad02377d85ebcd5df804d4d3c74688ce662b1c9378100f9b921bc3359cdb02f06"
+  "sig": "19ab36552897fae447e49b5280c44c82e523f145fbe47050029a97a7c4e2162ac17a382d5592308914612a780a7001f24caaac63d70493a1f7d36a2582337904"
 }
