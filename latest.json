@@ -1,16 +1,16 @@
 {
-  "version": "3.5",
+  "version": "3.6",
   "min_supported": "2.0",
-  "published": "2026-12-13T16:36:49Z",
+  "published": "2026-12-14T14:21:24Z",
   "channel": "stable",
   "notes": {
-    "ru": "Фикс видимости врагов (m_bDormant) для прокастов и +12 встроенных Lua-комбо (Hoodwink, Ember Spirit, Storm Spirit, Tinker, Puck, Tiny, Lina, Lion, SF, Earthshaker, Axe, Zeus)",
-    "en": "Fixed enemy visibility (m_bDormant) for combos and added 12 built-in hero combo scripts (Hoodwink, Ember Spirit, Storm Spirit, Tinker, Puck, Tiny, Lina, Lion, SF, Earthshaker, Axe, Zeus)"
+    "ru": "Ползунок тира Dota Plus на странице героя, все активные предметы в комбо, 32 встроенных Lua-скрипта, фикс слота головы.",
+    "en": "Per-hero Dota Plus tier slider, all active items in combos, 32 built-in Lua scripts, head slot fix."
   },
   "exe": {
-    "url": "https://github.com/w3lsq6ss-afk/aeon-launcher/releases/download/v3.5/aeon_changer.exe",
-    "size": 37149536,
-    "sha256": "53741b5585b7c939defbbb41714707ff25dd1b06a1b6b3aa48b97775834b607e"
+    "url": "https://github.com/w3lsq6ss-afk/aeon-launcher/releases/download/v3.6/aeon_changer.exe",
+    "size": 37176885,
+    "sha256": "9e4575ff4eda535ec0106f5380b67f779c810aabfbfea041e27b76622fbd95fa"
   },
-  "sig": "19ab36552897fae447e49b5280c44c82e523f145fbe47050029a97a7c4e2162ac17a382d5592308914612a780a7001f24caaac63d70493a1f7d36a2582337904"
+  "sig": "369e26fd494f883893b4835c9b43f9c0efb4b4b8324b982b42da150ea294cd9026a40cd82b0c82160f5ff2ce1bffa948c0cf96bd4013673aa6164f2e6a32950f"
 }
